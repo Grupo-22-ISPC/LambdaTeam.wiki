@@ -39,9 +39,9 @@ Sugerencia: crear archivo .gitignore específico para proyectos WordPress
 
 📸 Evidencia de instalación:
 
-Luis Gastón Alonso [Capturas de pantalla - Instalación XAMPP y WordPress](https://docs.google.com/document/d/1rsVtsNLMXEIXkhkq1ndXwDkOj1cCoJ4I/edit)  
-Emilce Agustina Torres [Capturas de pantalla - Instalación XAMPP y WordPress](https://docs.google.com/document/d/1PsQ7yl7X7SdayN80_WISGDfy0ETK-_vLKD7_OonxPm4/edit?usp=sharing)
-Luis Gerardo Catalas [Capturas de pantalla sobre Instalación XAMPP y WordPress](https://docs.google.com/document/d/1J7LoHsoAoSc-PY6RAGyQao-4hKCzm95t/edit)
+- Luis Gastón Alonso [Capturas de pantalla - Instalación XAMPP y WordPress](https://docs.google.com/document/d/1rsVtsNLMXEIXkhkq1ndXwDkOj1cCoJ4I/edit)  
+- Emilce Agustina Torres [Capturas de pantalla - Instalación XAMPP y WordPress](https://docs.google.com/document/d/1PsQ7yl7X7SdayN80_WISGDfy0ETK-_vLKD7_OonxPm4/edit?usp=sharing)
+- Luis Gerardo Catalas [Capturas de pantalla sobre Instalación XAMPP y WordPress](https://docs.google.com/document/d/1J7LoHsoAoSc-PY6RAGyQao-4hKCzm95t/edit)
 ---
 
 ## 📅 Revisión del Sprint
