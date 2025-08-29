@@ -6,7 +6,8 @@ Sitio web tipo **portafolio profesional** desarrollado en WordPress para mostrar
 ### 🔹 Integrantes y Roles
 - **Gerardo** – Product Owner  
 - **Kevin** – Scrum Master  
-- **Emilce** – Developer (Diseño / WordPress)  
+- **Emilce** – Developer (Diseño / WordPress) 
+- **Martin** - Developer (Frontend / Backend)
 - **Luis Gastón Alonso** – Developer (Contenido / Documentación)  
 
 ---
