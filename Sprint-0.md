@@ -39,8 +39,7 @@ Sugerencia: crear archivo .gitignore específico para proyectos WordPress
 
 📸 Evidencia de instalación:
 
-[Capturas de pantalla - Instalación XAMPP y WordPress](https://github.com/Grupo-22-ISPC/Lambda/wiki/tu-link-de-drive-aqui)
-[Documentación visual del proceso](https://github.com/Grupo-22-ISPC/Lambda/wiki/tu-link-de-drive-aqui)  
+Luis Gastón Alonso [Capturas de pantalla - Instalación XAMPP y WordPress](https://docs.google.com/document/d/1rsVtsNLMXEIXkhkq1ndXwDkOj1cCoJ4I/edit)  
 
 ---
 
