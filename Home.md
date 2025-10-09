@@ -85,6 +85,6 @@ Consultá el detalle y avances en las siguientes páginas de la Wiki:
 
 ## 🔗 Enlaces finales
 - 🌍 Sitio web online: [Enlace al hosting](https://lambda.infinityfreeapp.com/)
-- 📝 Documento ABP final: [Link a Drive](#)
-- 🖼️ Póster del proyecto: [Link a imagen o PDF](#)
+- 📝 Documento ABP final: [Link a Drive](https://docs.google.com/document/d/1aHJL6ZwFIFbWfe7NDayfavMr4yxSGU5m/edit?usp=sharing&ouid=105018793136514464819&rtpof=true&sd=true)
+- 🖼️ Póster del proyecto: [Link a imagen o PDF](https://www.canva.com/design/DAG1QH5Wem8/F6uIPnXea9mKrJg07RM-tQ/edit?utm_content=DAG1QH5Wem8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
