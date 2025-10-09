@@ -79,5 +79,12 @@ Consultá el detalle y avances en las siguientes páginas de la Wiki:
 | Baja | Carga de contenido final (textos, imágenes, portfolio) | ⬜ |
 | Baja | Publicación en hosting gratuito | ⬜ |
 
+---
 
+## 📝 Documentación Adicional
+
+## 🔗 Enlaces finales
+- 🌍 Sitio web online: [Enlace al hosting](https://lambda.infinityfreeapp.com/)
+- 📝 Documento ABP final: [Link a Drive](#)
+- 🖼️ Póster del proyecto: [Link a imagen o PDF](#)
 
