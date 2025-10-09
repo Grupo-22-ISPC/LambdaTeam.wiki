@@ -1,7 +1,9 @@
 # 🎨 Sprint 1 – Estructura del Sitio y Contenido del Equipo
 
-**Duración:** (29/08/2025 – 11/09/2025)  
-**Objetivo del Sprint:** Crear la estructura principal del sitio web, configurar las páginas clave y publicar contenido individual validado por cada integrante.
+**Duración:** 29/08/2025 – 11/09/2025  
+**Objetivo:** Crear la estructura principal del sitio web, configurar las páginas clave y publicar contenido individual validado por cada integrante.  
+**Scrum Goal:** Tener la primera versión navegable del sitio “Lambda” con páginas funcionales y estructura estable.
+
 
 ---
 
@@ -19,7 +21,7 @@
 
 ## 📌 Resultados Esperados
 
-- Menú principal funcional con las secciones: Inicio, Presentación, Integrantes, Tecnologías, Experiencia laboral, Contacto  
+- Menú principal funcional con las secciones: Home, Sobre nosotros, Contacto, Tecnologías, Blog  
 - Página de Presentación con misión, visión y listado de integrantes  
 - Página de Contacto con formulario, email y redes sociales  
 - Páginas individuales de CV publicadas por cada integrante desde su propio usuario  
