@@ -1,7 +1,9 @@
 # 📝 Sprint 2 – Contenido Técnico y Finalización
 
-**Duración:** (12/09/2025 – 25/09/2025)  
-**Objetivo del Sprint:** Incorporar contenido técnico, implementar el blog de experiencia laboral, configurar etiquetas y avanzar con los entregables finales del proyecto.
+**Duración:** 12/09/2025 – 25/09/2025  
+**Objetivo del Sprint:** Incorporar contenido técnico, implementar el blog de experiencia laboral, configurar etiquetas y avanzar con los entregables finales del proyecto.  
+**Scrum Goal:** Entregar un sitio funcional con contenido técnico completo y todos los elementos requeridos por las consignas del Proyecto ABP.
+
 
 ---
 
@@ -35,29 +37,32 @@
 
 | Tarea | Responsable | Estado |
 |-------|-------------|--------|
-| Submenú Tecnologías | Emilce / Gastón | ✅ Completado |
-| Páginas de tecnologías | Todos | 🚧 En progreso |
-| Blog de Experiencia | Martín / Kevin | ✅ Completado |
-| Etiquetas técnicas | Gastón | ✅ Completado |
-| Tienda WooCommerce | Emilce | ⬜ Pendiente |
-| Documento Final ABP | Gerardo / Gastón | 🚧 En progreso |
-| Póster del Proyecto | Kevin | 🚧 En progreso |
+| Submenú Tecnologías | ✅ |
+| Páginas de tecnologías | ✅ |
+| Blog de Experiencia | ✅ |
+| Etiquetas técnicas | ✅ |
+| Tienda WooCommerce | ✅ |
+| Documento Final ABP | ✅ |
+| Póster del Proyecto | ✅ |
 
 ---
 
 ## 🔎 Observaciones
 
-- Las tecnologías documentadas incluyen: HTML, CSS, JavaScript, Python, WordPress, MySQL  
-- Las etiquetas fueron creadas y aplicadas correctamente en las entradas del blog  
-- Las entradas del blog reflejan experiencias académicas y áreas de servicio del grupo  
-- La tienda WooCommerce está en evaluación según disponibilidad del equipo  
+- Las tecnologías documentadas incluyen: HTML, CSS, JavaScript, Python
+- Las etiquetas fueron creadas y aplicadas correctamente en las entradas del blog.  
+- Las entradas del blog reflejan experiencias académicas y áreas de servicio del grupo.  
+- La tienda WooCommerce está en evaluación según disponibilidad del equipo.  
+- Se aplicaron categorías y etiquetas desde el panel de “Entradas → Categorías/Tags”.  
+- Se verificó la correcta vinculación de las páginas en el menú principal.
 - El documento final y el póster están en proceso y se publicarán en el bloque “PROYECTO FINAL ABP”
 
 ---
 
 ## 📸 Evidencia del Sprint
 
-- Póster del proyecto: [Enlace al póster](#)
+- Póster del proyecto: [Enlace al póster](#)  
+- Documento Final ABP: [Enlace al documento compartido](#)  
 
 ---
 
